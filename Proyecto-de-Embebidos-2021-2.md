@@ -7,4 +7,15 @@
 -María Camila Sánchez López  
 -Sebastián Rodrigo Cala Gómez
 
-kj   
+# ¿En qué consiste el proyecto?
+
+# Componentes del proyecto
+
+# Requerimientos funcionales
+
+# Requerimientos no funcionales
+
+# Hardware
+***ESP 32***
+
+# Software
