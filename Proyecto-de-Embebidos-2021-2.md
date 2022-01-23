@@ -11,7 +11,7 @@
 El proyecto consiste en 5 wueyes dando su mejor esfuerzo para terminar el milagro, el milagro(?), Si! el milagro, acabar con esta monda.
 
 # Componentes del proyecto
-##Etapa de Potencia
+## Etapa de Potencia
 Talvez la etapa de potencia más chingona que jamás se halla realizado, por qué? se preguntaran, bueno porque prende y si no prende, prendera en llamas junto con la PCB.
 # Requerimientos funcionales
 
