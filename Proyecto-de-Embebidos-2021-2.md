@@ -12,7 +12,7 @@ El proyecto consiste en 5 wueyes dando su mejor esfuerzo para terminar el milagr
 
 # Componentes del proyecto
 ## Etapa de Potencia
-Talvez la etapa de potencia más chingona que jamás se halla realizado, por qué? se preguntaran, bueno porque prende y si no prende, prendera en llamas junto con la PCB.
+Talvez la etapa de potencia más chingona que jamás se halla realizado, por qué? se preguntaran. Chingona porque prende y si no prende, prendera en llamas junto con la PCB.
 # Requerimientos funcionales
 
 # Requerimientos no funcionales
