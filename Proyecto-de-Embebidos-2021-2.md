@@ -106,7 +106,8 @@ Para el diseño del esquemático general y la PCB del sistema se hace uso del so
 Para la etapa de potencia se emplearon 2 circuitos reguladores con su correspondiente etapa de acople y de revisión de estado. La primera etapa de regulación a 5V, consiste en un integrado Lm 7805 y un impulsor de corriente, realizado con el fin de ampliar el rango de corriente del circuito a partir de un TIP 42C de 6 A .Finalmente la segunda etapa de regulación a 3.3V realizada por medio de un integrado 1117-3.3. El esquema implementado se evidencia a continuación:
 
 <div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot.jpeg"></div> 
-Con el fin de simular el funcionamiento de la etapa propuesta, se realizo la simulación para varios tipos de escenarios para los cuales se comrobo el rendimiento satisfactorio del sistema implementado.  
-
+Con el fin de simular el funcionamiento de la etapa propuesta, se realizo la simulación para varios tipos de escenarios para los cuales se comprobo el rendimiento satisfactorio del sistema implementado.
+***En vacio:***
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_Vacio.jpeg"></div> 
 ## Cotizaciones
 ## Elaboración 
