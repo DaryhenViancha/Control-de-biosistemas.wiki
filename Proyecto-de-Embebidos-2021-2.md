@@ -9,19 +9,98 @@
 
 # ¿En qué consiste el proyecto?
 
+El proyecto pretende brindar un sistema embebido que sirva de apoyo al agricultor pequeño o mediano para tomar mejores decisiones y mejorar la eficiencia de su cultivo.  
+
+Es así como el sistema propuesto aspira, por medio de una interfaz gráfica, brindar al usuario datos relevantes para el correcto cuidado de un cultivo en específico tales como:  
+ 
+- Humedad del suelo
+- Calidad del aire
+- Temperatura ambiente
+- Humedad del aire
+- Radiación solar (Nivel de luz)
+
+El proyecto se puede entender mediante 3 secciones o sistemas generales que se enuncian de manera breve a continuación   
+
+<div align="center"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/diagramas/agricultura_precision.png"></div>  
+
+Ahora bien el proceso que sigue el sistema embebido de manera general se describe mejor en el siguiente diagrama  
+
+<div align="center"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/diagramas/flujo_proceso_general.png"></div>  
+
+Analizando ambos diagramas se comprende que las etapas generales del proceso son: 
+
+- Sensado de variables
+- Procesamiento de los datos 
+- Visualización del estado y/o control del cultivo
+
+***Nota aclaratoria:*** En el planteamiento del proyecto se consideró el sensado del PH del cultivo, sin embargo en posteriores sesiones de desarrollo se descartó esta posibilidad por razones presupuestales y de disponibilidad del sensor.
+
+Luego para un comprensión más detallada del proyecto se presenta un diagrama de la arquitectura que tendrá el sistema y el flujo que seguirán los datos involucrados en el proceso
+
+
+<div align="center"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/diagramas/arquitectura_biosistemas.drawio.png"></div>  
+
 
 # Componentes del proyecto
-## Etapa de Potencia
+## Hardware
+### ESP 32S
 
-Para la etapa de potencia se emplearon 2 reguladores, el primero de 3.3 V compuesto por un integrado 1117-3.3 y una etapa de acople, y el segundo compuesto por un integrado Lm 7805 y un impulsor de corriente realizado a partir de un TIP 42C, el esquema de esta etapa se evidencia a continuación:
-//Etapa bien chingona
-Con el fin de simular las cargas de estas etapas se probaron varios escenarios para ver su comportamiento, pero como la sangre de cristo tiene poder y el ilustrísimo redactor de esta bella historia fue a Jerusalén a extraerla del mismísimo cuerpo de Cristo, para regarla sobre todo el diseño, puedo asegurar con toda firmeza que funcionara.   
+Para el procesamiento de datos del sistema se hará uso del chip ESP32S
+<div align="center" ><img src="https://uelectronics.com/wp-content/uploads/2019/04/AR0949-ESP32S-PINOUT.jpg" width= 30%></div>  
+
+Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/ESP32.PDF)
+
+### BH1750
+
+Mediante este sensor se medirá la radiación solar (nivel de luz) presente en el cultivo
+
+<div align="center" ><img src="https://http2.mlstatic.com/D_NQ_NP_674327-MCO31541088973_072019-O.jpg" width= 20%></div> 
+
+Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/BH1750.PDF)
+
+### DHT22
+
+Mediante este sensor se medirá la temperatura y humedad del ambiente
+
+<div align="center" ><img src="https://media.naylampmechatronics.com/266-medium_default/sensor-de-temperatura-y-humedad-relativa-dht22-am2302.jpg" width= 20%></div> 
+
+Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/Digital%2Bhumidity%2Band%2Btemperature%2Bsensor%2BAM2302.pdf)
+
+### YL100
+
+Mediante este sensor se medirá la humedad del suelo
+
+<div align="center" ><img src="https://images.jumpseller.com/store/mactornica/5516510/1.jpg?1639444483" width= 20%></div> 
+
+### MQ135
+
+Mediante este sensor se medirá la calidad del aire presente en el cultivo
+
+<div align="center" ><img src="https://img.joomcdn.net/2d083c59401dae94c76b2c6f033a76885ef1e470_original.jpeg" width= 20%></div> 
+
+Para más información del dispositivo se puede consultar los siguientes Datasheets 
+
+- [Datasheet Fabricante 1](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/MQ%20135/MQ135-winsen.pdf)
+- [Datasheet Fabricante 2](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/MQ%20135/MQ135.pdf)
+
+## Software
+
+ 
 
 # Requerimientos funcionales
 
 # Requerimientos no funcionales
 
-# Hardware
-***ESP 32***
 
-# Software
+
+# Desarrollo 
+## Diseño 
+
+### Etapa de Potencia
+
+Para la etapa de potencia se emplearon 2 reguladores, el primero de 3.3 V compuesto por un integrado 1117-3.3 y una etapa de acople, y el segundo compuesto por un integrado Lm 7805 y un impulsor de corriente realizado a partir de un TIP 42C, el esquema de esta etapa se evidencia a continuación:
+//Etapa bien chingona
+Con el fin de simular las cargas de estas etapas se probaron varios escenarios para ver su comportamiento, pero como la sangre de cristo tiene poder y el ilustrísimo redactor de esta bella historia fue a Jerusalén a extraerla del mismísimo cuerpo de Cristo, para regarla sobre todo el diseño, puedo asegurar con toda firmeza que funcionara.  
+
+## Cotizaciones
+## Elaboración 
