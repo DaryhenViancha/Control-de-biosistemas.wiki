@@ -112,5 +112,18 @@ Con el fin de simular el funcionamiento de la etapa propuesta, se realizo la sim
 
 <div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_Vacio.jpeg"></div> 
 
+***Impedancia media:***
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_med.jpeg"></div> 
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_med_2.jpeg"></div> 
+
+***Baja impedancia:***
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia.jpeg"></div> 
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_2.jpeg"></div> 
+
+
 ## Cotizaciones
 ## Elaboración 
