@@ -56,7 +56,7 @@ Mediante este sensor se medirá la radiación solar (nivel de luz) presente en e
 
 <div align="center" ><img src="https://http2.mlstatic.com/D_NQ_NP_674327-MCO31541088973_072019-O.jpg" width= 20%></div> 
 
-Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/BH1750.PDF)
+Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/BH1750.pdf)
 
 ### DHT22
 
