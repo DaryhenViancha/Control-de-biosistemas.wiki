@@ -107,7 +107,10 @@ Para la etapa de potencia se emplearon 2 circuitos reguladores con su correspond
 
 <div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot.jpeg"></div> 
 Con el fin de simular el funcionamiento de la etapa propuesta, se realizo la simulación para varios tipos de escenarios para los cuales se comprobo el rendimiento satisfactorio del sistema implementado.
-***En vacio:***
+
+***En vacío:***
+
 <div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_Vacio.jpeg"></div> 
+
 ## Cotizaciones
 ## Elaboración 
