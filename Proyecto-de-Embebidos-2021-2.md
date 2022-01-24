@@ -56,7 +56,7 @@ Mediante este sensor se medirá la radiación solar (nivel de luz) presente en e
 
 <div align="center" ><img src="https://http2.mlstatic.com/D_NQ_NP_674327-MCO31541088973_072019-O.jpg" width= 20%></div> 
 
-Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/BH1750.pdf)
+Para más información del dispositivo se puede consultar su respectivo [Datasheet](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/BH1750.pdf) o el siguiente [Tutorial de uso](https://naylampmechatronics.com/blog/44_tutorial-modulo-sensor-de-luz-bh1750.html)
 
 ### DHT22
 
@@ -72,6 +72,8 @@ Mediante este sensor se medirá la humedad del suelo
 
 <div align="center" ><img src="https://images.jumpseller.com/store/mactornica/5516510/1.jpg?1639444483" width= 20%></div> 
 
+Para más información de este módulo se puede consultar la documentación que aporta el distribuidor de electrónica y tecnología [Mactrónica](https://www.mactronica.com.co/sensor-de-humedad-del-suelo-yl-100)
+
 ### MQ135
 
 Mediante este sensor se medirá la calidad del aire presente en el cultivo
@@ -82,6 +84,8 @@ Para más información del dispositivo se puede consultar los siguientes Datashe
 
 - [Datasheet Fabricante 1](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/MQ%20135/MQ135-winsen.pdf)
 - [Datasheet Fabricante 2](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/datasheets/MQ%20135/MQ135.pdf)
+
+También si se quiere conocer el funcionamiento del dispositivo como módulo, se puede consultar la información que provee el distribuidor [Mercado Libre](https://articulo.mercadolibre.com.co/MCO-512369193-sensor-mq-135-mq135-calidad-del-aire-arduino-co2-_JM)
 
 ## Software
 
