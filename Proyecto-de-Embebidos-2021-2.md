@@ -89,7 +89,7 @@ También si se quiere conocer el funcionamiento del dispositivo como módulo, se
 
 ## Software
 
- 
+Para el diseño del esquemático general y la PCB del sistema se hace uso del software libre:  <a href="https://www.kicad.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/KiCad-Logo.svg/1280px-KiCad-Logo.svg.png" width= 8%></a>
 
 # Requerimientos funcionales
 
