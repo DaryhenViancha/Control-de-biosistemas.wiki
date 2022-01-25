@@ -126,4 +126,19 @@ Con el fin de simular el funcionamiento de la etapa propuesta, se realizo la sim
 
 
 ## Cotizaciones
+
+Una vez realizado el diseño de la PCB se procede a buscar diferentes opciones de fabricantes para poder optimizar los recursos disponibles para el proyecto, de esta manera se obtuvieron las siguientes alternativas para la manufactura de las PCB 
+
+- Fabricante 1:   
+<a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Cotizaciones%20PCB/COT_MICROCIRCUITOS.pdf"><img src="https://pcbmicrocircuitos.com/wp-content/uploads/2016/12/logo-microcircuitos.png" ></a>  
+
+- Fabricante 2:   
+<a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Cotizaciones%20PCB/COT_SEED_TECH.pdf"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/logo_seed_tech.png" ></a> 
+
+- Fabricante 3:   
+<a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Cotizaciones%20PCB/COT_CIRCUITOS%26DISE%C3%91OS.pdf"><img src="https://xn--circuitosydiseos-kub.com/imagenes/logo.png" width = "12%" ></a>
+
+
+
+
 ## Elaboración 
