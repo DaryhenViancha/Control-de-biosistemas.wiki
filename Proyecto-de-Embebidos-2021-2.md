@@ -136,7 +136,7 @@ Una vez realizado el diseño de la PCB se procede a buscar diferentes opciones d
 <a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Cotizaciones%20PCB/COT_SEED_TECH.pdf"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/logo_seed_tech.png" ></a> 
 
 - Fabricante 3:   
-<a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Cotizaciones%20PCB/COT_CIRCUITOS%26DISE%C3%91OS.pdf"><img src="https://xn--circuitosydiseos-kub.com/imagenes/logo.png" width = "12%" ></a>
+<a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Cotizaciones%20PCB/COT_CIRCUITOS%26DISE%C3%91OS.pdf"><img src="https://xn--circuitosydiseos-kub.com/imagenes/logo.png" width = "14%" ></a>
 
 
 
