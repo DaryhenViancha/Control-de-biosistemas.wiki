@@ -91,16 +91,28 @@ También si se quiere conocer el funcionamiento del dispositivo como módulo, se
 
 Para el diseño del esquemático general y la PCB del sistema se hace uso del software libre:  <a href="https://www.kicad.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/KiCad-Logo.svg/1280px-KiCad-Logo.svg.png" width= 8%></a>
 
-# Requerimientos funcionales
+# Características deseadas en el proyecto
 
-# Requerimientos no funcionales
-
+- El sistema debe sensar todas las variables de interés con frecuencias apropiadas según el cultivo 
+- El sistema debe mantener un histórico de los datos recopilados para permitir un seguimiento de las variables
+- El sistema debe aportar una interfaz donde el usuario (agricultor) pueda visualizar las variables de interés 
+- El sistema debe ser capaz de controlar unos actuadores y por medio de ellos modificar los parámetros sensados
+- El sistema debe actuar solo si el agricultor lo solicita
+- El sistema debe alertar al agricultor en caso de identificar condiciones negativas para el cultivo
 
 
 # Desarrollo 
 ## Diseño 
 
+El diseño del proyecto contempla la implementación de los sensores mediante módulos toda vez que al estar aplicado al control de un ambiente es necesario ubicar los sensores en diferentes ubicaciones del mismo.
 
+
+De la misma manera y bajo el mismo argumento se contempla el diseño de una PCB central encargada del procesamiento de los datos recopilados a través de los módulos de sensado y una PCB complementaria encargada del manejo de actuadores en el sistema. 
+
+   
+Mediante KiCad se realiza el diseño del esquemático general de conexiones del sistema como 
+
+ 
 ### Etapa de Potencia
 
 Para la etapa de potencia se emplearon 2 circuitos reguladores con su correspondiente etapa de acople y de revisión de estado. La primera etapa de regulación a 5V, consiste en un integrado Lm 7805 y un impulsor de corriente, realizado con el fin de ampliar el rango de corriente del circuito a partir de un TIP 42C de 6 A .Finalmente la segunda etapa de regulación a 3.3V realizada por medio de un integrado 1117-3.3. El esquema implementado se evidencia a continuación:
