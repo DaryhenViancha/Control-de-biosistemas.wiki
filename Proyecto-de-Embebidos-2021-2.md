@@ -115,11 +115,11 @@ Mediante KiCad se realiza el diseño del esquemático general de conexiones del 
 
 - Para la PCB de sensado y procesamiento de datos 
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/esq_gnral.png" width = 70%></div> 
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/esq_gnral.png" width = 80%></div> 
 
 - Para la PCB de actuación
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/esq_gnral_reles.png" width = 70%></div> 
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/esq_gnral_reles.png" width = 80%></div> 
 
 Luego con base en los esquemáticos se realiza el diseño real de las PCB para visualizar la mejor organización de sus componentes y poder pasar a la fase de fabricación de las mismas, así pues se tienen los diseños de las dos PCB (central y complementaria) a continuación 
 
