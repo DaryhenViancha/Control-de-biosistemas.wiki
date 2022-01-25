@@ -107,12 +107,31 @@ Para el diseño del esquemático general y la PCB del sistema se hace uso del so
 El diseño del proyecto contempla la implementación de los sensores mediante módulos toda vez que al estar aplicado al control de un ambiente es necesario ubicar los sensores en diferentes ubicaciones del mismo.
 
 
-De la misma manera y bajo el mismo argumento se contempla el diseño de una PCB central encargada del procesamiento de los datos recopilados a través de los módulos de sensado y una PCB complementaria encargada del manejo de actuadores en el sistema. 
+***Nota aclaratoria:*** La etapa de potencia se detalla en una subsección más adelante  
 
-   
+De la misma manera y bajo el mismo argumento se contempla el diseño de una PCB central encargada del procesamiento de los datos recopilados a través de los módulos de sensado y una PCB complementaria encargada del manejo de actuadores en el sistema. 
+  
 Mediante KiCad se realiza el diseño del esquemático general de conexiones del sistema como 
 
- 
+- Para la PCB de sensado y procesamiento de datos 
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/esq_gnral.png" width = 70%></div> 
+
+- Para la PCB de actuación
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/esq_gnral_reles.png" width = 70%></div> 
+
+Luego con base en los esquemáticos se realiza el diseño real de las PCB para visualizar la mejor organización de sus componentes y poder pasar a la fase de fabricación de las mismas, así pues se tienen los diseños de las dos PCB (central y complementaria) a continuación 
+
+- Para la PCB de procesamiento y sensado 
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/PCB-ESP32S.png" width = 40%> <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/PCB-ESP32S_2.png" width = 40%></div> 
+
+- Para la PCB de actuación
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/PCB-ESP32S_reles.png" width = 40%> <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/PCB-ESP32S_reles2.png" width = 40%></div> 
+
+
 ### Etapa de Potencia
 
 Para la etapa de potencia se emplearon 2 circuitos reguladores con su correspondiente etapa de acople y de revisión de estado. La primera etapa de regulación a 5V, consiste en un integrado Lm 7805 y un impulsor de corriente, realizado con el fin de ampliar el rango de corriente del circuito a partir de un TIP 42C de 6 A .Finalmente la segunda etapa de regulación a 3.3V realizada por medio de un integrado 1117-3.3. El esquema implementado se evidencia a continuación:
@@ -126,15 +145,14 @@ Con el fin de simular el funcionamiento de la etapa propuesta, se realizo la sim
 
 ***Impedancia media:***
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_med.jpeg"></div> 
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_med_2.jpeg"></div> 
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_med.jpeg"> <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_med_2.jpeg"></div> 
 
 ***Baja impedancia:***
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia.jpeg"></div> 
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_2.jpeg"></div> 
+
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia.jpeg"> <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Simulaciones/Etapa_Potencia/Imagenes/Etapa_pot_baja_impedancia_2.jpeg"></div> 
 
 
 ## Cotizaciones
