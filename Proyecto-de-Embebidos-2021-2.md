@@ -171,4 +171,9 @@ Una vez realizado el diseño de la PCB se procede a buscar diferentes opciones d
 
 
 
-## Elaboración 
+## Elaboración PCB
+
+Una vez realizado el proceso de cotización y analizando costos, tiempos de espera y demás factores se optó por el fabricante 3 el cual de acuerdo a los tiempos estipulados elaboró y entregó un prototipo de cada tarjeta diseñada 
+
+<img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb-elab1.jpeg" > <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb-elab2.jpeg" >
+
