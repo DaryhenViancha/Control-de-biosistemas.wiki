@@ -175,7 +175,7 @@ Una vez realizado el diseño de la PCB se procede a buscar diferentes opciones d
 
 Una vez realizado el proceso de cotización y analizando costos, tiempos de espera y demás factores se optó por el fabricante 3 el cual de acuerdo a los tiempos estipulados elaboró y entregó un prototipo de cada tarjeta diseñada  
 
-<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb-elab1.jpeg" width= 22% > <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb-elab2.jpeg" width= 19% ></div> 
+<div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb-elab1.jpeg" width= 18% > <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb-elab2.jpeg" width= 19% ></div> 
 
 De acuerdo a los diseños realizados y en paralelo a la elaboración de la PCB se realizó la compra de todos los componentes que conforman las tarjetas de procesamiento y control en los siguientes establecimientos  
 
