@@ -189,4 +189,6 @@ Una vez se reunieron todos los componentes y las pcb, se procedió a soldar los 
 
 De forma paralela a la construcción y elaboración de las PCB se realizó la prueba y caracterización de los sensores, así pues se tiene 
 
-# BH1750
+### BH1750
+
+En el link se puede observar el </a> <a href="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/BH1750/BH1750.ino"> Código utilizado </a> 
