@@ -191,4 +191,6 @@ De forma paralela a la construcción y elaboración de las PCB se realizó la pr
 
 ### BH1750
 
-En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/BH1750/BH1750.ino){:target="_blank"}
+En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/BH1750/BH1750.ino)
+
+
