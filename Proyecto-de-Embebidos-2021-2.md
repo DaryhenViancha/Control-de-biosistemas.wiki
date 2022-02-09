@@ -184,3 +184,9 @@ De acuerdo a los diseños realizados y en paralelo a la elaboración de la PCB s
 Una vez se reunieron todos los componentes y las pcb, se procedió a soldar los elementos obteniendo los siguientes resultados 
 
 <div align="center" ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb_elem1.jpeg" width = 40% ><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb_elem2.jpeg" width = 40% > <img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/pcb_elem3.jpeg" width = 40% ></div> 
+
+## Programación Sensores
+
+De forma paralela a la construcción y elaboración de las PCB se realizó la prueba y caracterización de los sensores, así pues se tiene 
+
+# BH1750
