@@ -193,4 +193,14 @@ De forma paralela a la construcción y elaboración de las PCB se realizó la pr
 
 En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/BH1750/BH1750.ino)
 
+### MQ135
 
+En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/MQ135.ino)
+
+### YL100
+
+En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/YL-100.ino)
+
+### Integración sensado con Firebase v1.0
+
+En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/Prueba_Proyecto.ino)
