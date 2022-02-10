@@ -208,7 +208,7 @@ Primer intento [v1.0](https://github.com/DaryhenViancha/Control-de-biosistemas/b
 
 Segundo intento [v2.0](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/Embebidos.ino)
 
-<div align="center"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/prueba_prog.jpeg" width = 80% ></div>
+<div align="center"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Recursos/imagenes_wiki/prueba_prog.jpeg" width = 95% ></div>
 
 ## Mockup Aplicación
 
