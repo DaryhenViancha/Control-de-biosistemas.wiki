@@ -201,6 +201,6 @@ En el link se puede observar el [Código Utilizado](https://github.com/DaryhenVi
 
 En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/YL-100.ino)
 
-### Integración sensado con Firebase v1.0
+### Integración sensado con Firebase 
 
-En el link se puede observar el [Código Utilizado](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/Prueba_Proyecto.ino)
+[v1.0](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/Prueba_Proyecto.ino)
