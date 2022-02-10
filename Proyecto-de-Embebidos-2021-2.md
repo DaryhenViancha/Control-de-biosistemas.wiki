@@ -3,7 +3,7 @@
 ### Integrantes: 
 - Carlos Stiven Rodríguez Aroca  
 - Daryhen Viancha Quinchía  
-- Johan Sebastián Gamba Sierra  
+- Johan Sebastian Gamba Sierra  
 - María Camila Sánchez López  
 - Sebastián Rodrigo Cala Gómez
 
