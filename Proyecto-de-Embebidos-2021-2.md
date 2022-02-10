@@ -204,3 +204,7 @@ En el link se puede observar el [Código Utilizado](https://github.com/DaryhenVi
 ### Integración sensado con Firebase 
 
 [v1.0](https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/Programaci%C3%B3n/Prueba_Proyecto.ino)
+
+##Mockup Aplicación
+
+<div align="center"><img src="https://github.com/DaryhenViancha/Control-de-biosistemas/blob/main/diagramas/mockup.png"></div>
